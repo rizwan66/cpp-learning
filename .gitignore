@@ -1,0 +1,31 @@
+# Compiled binaries (files without extension in subdirs)
+01_basic/01_hello_world
+01_basic/02_variables_datatypes
+01_basic/03_operators
+01_basic/04_control_flow
+01_basic/05_functions
+01_basic/06_arrays_strings
+01_basic/07_pointers_references
+
+02_intermediate/01_classes_objects
+02_intermediate/02_constructors_destructors
+02_intermediate/03_inheritance
+02_intermediate/04_polymorphism
+02_intermediate/05_templates_intro
+02_intermediate/06_stl_containers
+02_intermediate/07_file_io
+02_intermediate/08_exception_handling
+
+03_advanced/01_smart_pointers
+03_advanced/02_move_semantics
+03_advanced/03_advanced_templates
+03_advanced/04_lambda_functional
+03_advanced/05_concurrency
+03_advanced/06_design_patterns
+03_advanced/07_modern_cpp_features
+
+# Generic patterns
+*.o
+*.out
+*.dSYM/
+a.out
